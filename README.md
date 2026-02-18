@@ -21,6 +21,12 @@ Follow these lessons in order:
 3. Practice the commands as you read
 4. Don't rush - muscle memory takes time to develop
 
+## Terminal Setup
+
+This guide includes setup instructions for **Ghostty** terminal, a modern, fast terminal emulator that works excellently with Vim. See:
+- **[Ghostty Setup](./00-setup-and-installation.md#ghostty-specific-setup)** - Basic Ghostty configuration in the setup guide
+- **[Ghostty Guide](./ghostty-guide.md)** - Complete Ghostty guide with advanced tips and workflows
+
 ## Tips for Learning Vim
 
 - **Practice daily**: Even 15 minutes a day will build muscle memory

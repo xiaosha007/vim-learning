@@ -518,6 +518,7 @@ set mouse=a
 
 ### Additional Resources
 
+- **[Complete Ghostty Guide](./ghostty-guide.md)** - Detailed Ghostty guide with advanced tips and workflows
 - Ghostty GitHub: https://github.com/ghostty-org/ghostty
 - Ghostty Documentation: Check `ghostty --help` or the GitHub wiki
 - Configuration examples: See Ghostty's example configs on GitHub
