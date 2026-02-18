@@ -52,14 +52,15 @@ Here's a comprehensive configuration optimized for Vim:
 # ============================================================================
 
 # Font Configuration
+# Note: Ligatures are handled by the font itself, not a config option
+# Choose a font that supports ligatures (Fira Code, JetBrains Mono, etc.)
 font-family = "Fira Code"
 font-size = 14
-font-ligatures = true
 
 # Alternative fonts (uncomment to use):
-# font-family = "JetBrains Mono"
-# font-family = "SF Mono"
-# font-family = "Cascadia Code"
+# font-family = "JetBrains Mono"  # Has ligatures
+# font-family = "Cascadia Code"   # Has ligatures
+# font-family = "SF Mono"         # No ligatures, but native macOS font
 
 # Window Appearance
 window-padding-x = 10
@@ -378,8 +379,8 @@ endif
 2. Set in Ghostty config:
    ```ini
    font-family = "Fira Code"
-   font-ligatures = true
    ```
+   **Note**: Ligatures are automatically enabled when using a font that supports them. No separate config option is needed.
 3. Restart Ghostty
 
 ### Issue: Mouse Not Working in Vim
